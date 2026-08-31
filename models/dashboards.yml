@@ -1,0 +1,15 @@
+Executive Revenue Dashboard:
+- orders_fact
+- support_ops_mart
+Customer Churn Dashboard:
+- risk_features
+- churn_prediction_features
+Risk & Fraud Dashboard:
+- product_dim
+- risk_features
+Marketing Attribution Dashboard:
+- churn_prediction_features
+- risk_features
+Finance Ops Dashboard:
+- support_ops_mart
+- risk_features
